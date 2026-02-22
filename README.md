@@ -1,0 +1,2 @@
+# Camii
+Büyük bir camii
